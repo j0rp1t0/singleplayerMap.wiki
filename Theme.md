@@ -3,8 +3,8 @@
 I the player to feel like a fairy/ knight who has discovered a fantastical new land. I was the air to be foggy with a whimsical purple mist and the flutter of a fairy's wings to be heard in the background. The sky is gloomy and cloudy, but you do not feel sadness, you feel relaxed.
 * We are in a fairytale land with knights and princesses, but not like Disney. More akin to Lord of the Rings or The Last Unicorn.
 * The beautiful land is being infested with creatures from limbo
-* Youll find creatures often within old homes, acting out everyday activities, could these creatures be not from limbo, but possible the leftover's of the villagers?
-* The explorable areas are abandoned campsites, small houses, hotels, and businesses. You'll find a lot of houses and completely left abandoned due to the owners abruptly escaping the creatures. Those who stayed were forced to due to lack of wealth.
+* Youll find creatures within the school, let out by The Evil Queen
+* The explorable areas are classrooms, schools grounds, etc
 * Castles, homey, nature, and royal.
 
 # Credits
