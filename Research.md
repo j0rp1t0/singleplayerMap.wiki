@@ -32,3 +32,9 @@ The next images are from the game Monster High Skulltimate Secrets for Nintendo 
 
 <img width="533" height="645" alt="Screenshot 2026-04-07 222348" src="https://github.com/user-attachments/assets/251cc96e-e5d2-495e-881d-7ef4c69289f8" />
 <img width="518" height="578" alt="Screenshot 2026-04-07 222353" src="https://github.com/user-attachments/assets/50be4b28-4017-4f15-9b9a-1ef3eb7a0375" />
+
+
+## Moodboard
+<img width="1060" height="635" alt="Screenshot 2026-04-08 231544" src="https://github.com/user-attachments/assets/44863a4c-9918-4d57-bd2c-2653c6ea12ca" />
+
+
